@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/KingLinkTiger/RPIKiosk/master/img/FIRST%20Chesapeake%20Raspberry%20Pi%20Configuration%20Guide.drawio%20(1).png)
